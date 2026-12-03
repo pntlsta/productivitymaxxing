@@ -177,7 +177,7 @@ export const FLAGS = {
   'jan7-conflict': { severity: 'conflict', title: 'Jan 7: food crawl clashes with the dinner cruise',
     text: 'The Yaowarat food crawl starts at 6:30 PM, but Opulence check-in at ICONSIAM Pier 1 is 6:00–7:30 PM, and it is a dinner cruise. Suggest moving the Yaowarat crawl to the evening of Jan 6 (free after Wat Arun, and Chinatown is close to the temples), and keep Jan 7 for daytime Chinatown, ICONSIAM, then the cruise.' },
   'dmk-layover': { severity: 'tight', title: 'Jan 3: 2h55m connection at Don Mueang',
-    text: 'You land 11:40 AM and FD 3445 leaves 2:35 PM. In that window: Thai immigration (long lines in peak season), Terminal 1 → Terminal 2, and possibly collecting and re-checking bags. Better than the old 2h20m, but still do the TDAC beforehand, ask at MNL check-in whether bags are tagged through to Chiang Mai, and head straight to immigration.' },
+    text: 'You land 11:40 AM and FD 3445 leaves 2:35 PM. AirAsia calls this booking “Fly-Thru”, which normally means bags are checked through to Chiang Mai and you follow the transfer / Fly-Thru signs after Thai immigration (Terminal 1 → Terminal 2). Still do the TDAC beforehand, confirm at MNL check-in that bags are tagged to CNX, and head straight to immigration.' },
   'dagupan-cancel': { severity: 'todo', title: 'Dagupan Airbnb: free cancellation is only 24 hours',
     text: 'Cozy Haven Dagupan is free to cancel for 24 hours after booking, then non-refundable ($226.98 paid). If anything about Dec 23–29 might change, decide now.' },
   'pickup-72h': { severity: 'tight', title: 'Hotel pickup needs 72 hours’ notice',
